@@ -1,0 +1,4 @@
+Django>=5.1,<6.0
+gunicorn>=22.0
+requests>=2.32
+python-dotenv>=1.0

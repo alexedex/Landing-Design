@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block meta_description %}Связаться в Telegram и обсудить ваш проект: лендинг, карточки, баннеры.{% endblock %}
+{% block og_title %}Контакты — Дизайн-услуги{% endblock %}
+{% load form_extras %}
+{% block content %}
+  <h1 class="h2 mb-3">Контакты</h1>
+  <p class="text-muted">Заполните форму — я свяжусь с вами в Telegram.</p>
+
+  <form method="post" class="row gy-3 col-lg-8">
+    {% csrf_token %}
+    {{ form.honey }}  {# скрытое поле-ловушка #}
+    {{ form.ts }}     {# скрытое время показа формы #}
+
+    <div class="col-12">
+      <label class="form-label">{{ form.name.label }}</label>
+      {{ form.name|add_class:"form-control" }}
+      {% if form.name.errors %}
+        <div class="text-danger small">{{ form.name.errors.0 }}</div>
+      {% endif %}
+    </div>
+
+    <div class="col-12">
+      <label class="form-label">{{ form.telegram.label }}</label>
+      {{ form.telegram|add_class:"form-control" }}
+      <div class="form-text">{{ form.telegram.help_text }}</div>
+      {% if form.telegram.errors %}
+        <div class="text-danger small">{{ form.telegram.errors.0 }}</div>
+      {% endif %}
+    </div>
+
+    <div class="col-12">
+      <label class="form-label">{{ form.message.label }}</label>
+      {{ form.message|add_class:"form-control" }}
+      {% if form.message.errors %}
+        <div class="text-danger small">{{ form.message.errors.0 }}</div>
+      {% endif %}
+    </div>
+
+    <div class="col-12">
+      <button class="btn btn-primary">Отправить</button>
+    </div>
+  </form>
+{% endblock %}

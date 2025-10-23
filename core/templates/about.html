@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Обо мне — Дизайн-услуги{% endblock %}
+{% block meta_description %}Делаю понятный и продающий дизайн: лендинги, карточки маркетплейсов, баннеры. Чёткие сроки, фикс-бюджет, 2 круга правок и коммуникация без воды.{% endblock %}
+{% block og_title %}Обо мне — Дизайн-услуги{% endblock %}
+
+{% block content %}
+  <!-- Верхний блок доверия -->
+  <div class="row g-4 align-items-center mb-5">
+    <div class="col-md-5 col-lg-4">
+      <div class="ratio ratio-1x1 rounded overflow-hidden" style="max-width: 520px;">
+        <img src="{% static 'me.jpg' %}" alt="Фото дизайнера" class="w-100 h-100" style="object-fit: cover;">
+      </div>
+    </div>
+    <div class="col-md-7 col-lg-8">
+      <h1 class="h2 mb-3">Привет! Я делаю дизайн, который помогает продавать</h1>
+      <p class="text-muted mb-10 lg-10">
+        Фокус — понятность и конверсия. Без перегруза, с ясной структурой и сильными акцентами на выгоды. Работаю быстро и прозрачно: вы точно знаете, что и когда получите.
+      </p>
+
+      <!-- Маркеры доверия -->
+      <div class="d-flex flex-wrap gap-2 mb-4">
+        <span class="badge text-bg-light border">Лендинги</span>
+        <span class="badge text-bg-light border">Карточки маркетплейсов</span>
+        <span class="badge text-bg-light border">Баннеры</span>
+        <span class="badge text-bg-light border">UX-текст</span>
+        <span class="badge text-bg-light border">Адаптив</span>
+        <span class="badge text-bg-light border">Оптимизация изображений</span>
+      </div>
+
+
+
+    </div>
+  </div>
+
+  <!-- Процесс работы: понятно, сколько шагов и где контроль -->
+  <section class="mb-5">
+    <h2 class="h5 mb-3">Как работаю</h2>
+    <div class="row g-3">
+      <div class="col-md-4">
+        <div class="p-3 border rounded h-100">
+          <div class="small text-muted mb-1">1. Бриф (10–15 минут)</div>
+          <div class="fw-semibold">Цели, аудитория, референсы, дедлайн</div>
+          <p class="mb-0 small text-muted">Сразу фиксирую задачи и результат.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-3 border rounded h-100">
+          <div class="small text-muted mb-1">2. Предложение</div>
+          <div class="fw-semibold">Смета, сроки, 2–3 варианта решения</div>
+          <p class="mb-0 small text-muted">Выбираем подход, согласуем правки и тайминг.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-3 border rounded h-100">
+          <div class="small text-muted mb-1">3. Производство</div>
+          <div class="fw-semibold">Дизайн → правки → готовые файлы</div>
+          <p class="mb-0 small text-muted">Финальные макеты и экспорт в нужных форматах.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Гарантии: снимаем риски -->
+  <section class="mb-5">
+    <h2 class="h5 mb-3">Что я гарантирую</h2>
+    <ul class="mb-0">
+      <li><strong>Фиксированные сроки и бюджет</strong> — всё утверждаем до старта.</li>
+      <li><strong>2 круга правок</strong> включены в стоимость.</li>
+      <li><strong>Передача исходников</strong> и экспорт под площадки (WB/Ozon/лендинг).</li>
+      <li><strong>Продающий текст</strong> в ключевых местах: заголовки, выгоды, CTA.</li>
+    </ul>
+  </section>
+
+  <!-- Небольшой FAQ: закрываем частые вопросы -->
+  <section class="mb-5">
+    <h2 class="h5 mb-3">Частые вопросы</h2>
+    <div class="row g-3">
+      <div class="col-md-6">
+        <div class="p-3 border rounded h-100">
+          <div class="fw-semibold mb-1">Сколько по времени?</div>
+          <div class="small text-muted">Типовые задачи — 1–3 дня. Объёмные — по согласованному графику.</div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="p-3 border rounded h-100">
+          <div class="fw-semibold mb-1">Как отдаёте материалы?</div>
+          <div class="small text-muted">Ссылкой на архив/Диск + исходники (по договорённости).</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Финальный призыв -->
+  <section class="p-4 p-md-5 border rounded text-center">
+    <h2 class="h4 mb-2">Расскажите задачу — предложу решение</h2>
+    <p class="text-muted mb-3">Напишите пару строк о проекте — пришлю 2–3 варианта и стоимость.</p>
+    <a href="/contacts/" class="btn btn-primary btn-lg">Связаться</a>
+  </section>
+{% endblock %}
